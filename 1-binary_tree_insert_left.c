@@ -1,7 +1,7 @@
 #include "binary_trees.h"
 
 /**
- * binary_tree_insert_left - Creates a left child binary tree node
+ * binary_tree_insert_left - Inserts a left child binary tree node
  * @parent: Address of the parent node
  * @value: Value to store in the node
  *
