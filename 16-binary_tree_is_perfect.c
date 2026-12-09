@@ -43,6 +43,8 @@ int binary_tree_is_perfect(const binary_tree_t *tree)
 
 	if (!tree)
 		return (0);
+	if (!tree->left && !tree->right)
+		return (1);
 	l_nbr[0] = binary_tree_leaves(tree->left);
 	n_nbr[0] = binary_tree_nodes(tree->left);
 	l_nbr[1] = binary_tree_leaves(tree->right);
