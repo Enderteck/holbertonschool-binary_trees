@@ -1,7 +1,7 @@
 #include "binary_trees.h"
 
 /**
- * binary_tree_height - Returns the height of a binary tree,
+ * b_t_node_height - Returns the height of a binary tree,
  * the max length from root to a leaf
  * @tree: Addresse de l'arbre
  *
